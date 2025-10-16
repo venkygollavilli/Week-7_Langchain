@@ -95,4 +95,4 @@ while True:
         print("FINAL ANSWER:")
         print(response["answer"])
     except Exception as e:
-        print(f"\n[Error] Chain execution failed: {e}\n")
+        print(f"\n[Error] Chain execution failed: {e}\n")# Update for dynamic PDF ingestion
